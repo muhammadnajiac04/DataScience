@@ -23,9 +23,9 @@
 
 ## 🌌 Overview
 
-Welcome to my **Data Science** repository! This space serves as a curated collection of end-to-end data science workflows, experimental Jupyter notebooks, machine learning models, and data storytelling projects. 
+This repository is a practical collection of **Data Science and Machine Learning** implementations built using Python's core scientific stack. It covers the complete analytical lifecycle—from numerical computing and data wrangling with **NumPy** and **Pandas**, to visual exploration with **Matplotlib**, and predictive modeling using **Scikit-Learn**.
 
-From wrangling messy datasets to deploying predictive algorithms, each directory is structured to emphasize **reproducibility, clean code, and clear visual insights**.
+Each notebook and module is organized around clean, reproducible code and step-by-step analytical reasoning, bridging foundational statistical concepts with real-world problem solving.
 
 ---
 
