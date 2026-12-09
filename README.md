@@ -28,13 +28,3 @@ From wrangling messy datasets to deploying predictive algorithms, each directory
 
 ---
 
-## 🧭 Repository Architecture
-
-```text
-DataScience/
-├── 📂 01_Exploratory_Data_Analysis/   # Data cleaning, statistical summaries & visual storytelling
-├── 📂 02_Machine_Learning/            # Supervised & unsupervised learning implementations
-├── 📂 03_Deep_Learning_NLP/           # Neural networks, computer vision & text analytics
-├── 📂 04_End_to_End_Projects/         # Complete pipelines from raw data to model evaluation
-├── 📂 datasets/                       # Sample data & dataset documentation
-└── 📄 requirements.txt                # Project dependencies
