@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner (Optional: Replace with a custom banner or keep the SVG wave) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Data%20Science%20Portfolio&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20Raw%20Data%20into%20Actionable%20Intelligence&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Data%20Science%20&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20Raw%20Data%20into%20Actionable%20Intelligence&descAlignY=58&descSize=16" width="100%"/>
 
 <!-- Typing SVG Subtitle -->
 <a href="https://github.com/muhammadnajiac04/DataScience">
